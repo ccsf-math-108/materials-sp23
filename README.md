@@ -27,3 +27,11 @@ Spring 2023 student course materials for [MATH 108 Foundations of Data Science](
 | 15         | May 15 - May 21                              | Updating Probabilities, Case Studies, Course Review              | lab11            | 18.0 - 18.2             |                 |                     |          |
 | 16         | May 22 - May 24                              |                                                                  |                  |                         |                 |                     | final    |
 
+## License
+
+[![CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+The MATH 108 course materials from City College of San Francisco are licensed under a
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+These materials are derived from [Data 8: Foundations of Data Science](https://www.data8.org/) at UC Berkeley.
